@@ -1,0 +1,45 @@
+[0.487s] Invoking command in '/home/geovani/AutomodelCar/src/automodelcar': PYTHONPATH=/home/geovani/AutomodelCar/src/build/automodelcar/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/geovani/AutomodelCar/src/install/automodelcar/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/automodelcar build --build-base /home/geovani/AutomodelCar/src/build/automodelcar/build install --record /home/geovani/AutomodelCar/src/build/automodelcar/install.log --single-version-externally-managed install_data
+[0.666s] running egg_info
+[0.666s] writing ../build/automodelcar/automodelcar.egg-info/PKG-INFO
+[0.666s] writing dependency_links to ../build/automodelcar/automodelcar.egg-info/dependency_links.txt
+[0.666s] writing entry points to ../build/automodelcar/automodelcar.egg-info/entry_points.txt
+[0.666s] writing requirements to ../build/automodelcar/automodelcar.egg-info/requires.txt
+[0.666s] writing top-level names to ../build/automodelcar/automodelcar.egg-info/top_level.txt
+[0.667s] reading manifest file '../build/automodelcar/automodelcar.egg-info/SOURCES.txt'
+[0.668s] writing manifest file '../build/automodelcar/automodelcar.egg-info/SOURCES.txt'
+[0.668s] running build
+[0.668s] running build_py
+[0.668s] copying automodelcar/obstacle_detector_node.py -> /home/geovani/AutomodelCar/src/build/automodelcar/build/lib/automodelcar
+[0.668s] copying automodelcar/odom_node.py -> /home/geovani/AutomodelCar/src/build/automodelcar/build/lib/automodelcar
+[0.668s] copying automodelcar/camera_node.py -> /home/geovani/AutomodelCar/src/build/automodelcar/build/lib/automodelcar
+[0.668s] copying automodelcar/lane_detector_node.py -> /home/geovani/AutomodelCar/src/build/automodelcar/build/lib/automodelcar
+[0.668s] copying automodelcar/nav_controller.py -> /home/geovani/AutomodelCar/src/build/automodelcar/build/lib/automodelcar
+[0.669s] running install
+[0.669s] running install_lib
+[0.669s] copying /home/geovani/AutomodelCar/src/build/automodelcar/build/lib/automodelcar/obstacle_detector_node.py -> /home/geovani/AutomodelCar/src/install/automodelcar/lib/python3.10/site-packages/automodelcar
+[0.669s] copying /home/geovani/AutomodelCar/src/build/automodelcar/build/lib/automodelcar/odom_node.py -> /home/geovani/AutomodelCar/src/install/automodelcar/lib/python3.10/site-packages/automodelcar
+[0.669s] copying /home/geovani/AutomodelCar/src/build/automodelcar/build/lib/automodelcar/camera_node.py -> /home/geovani/AutomodelCar/src/install/automodelcar/lib/python3.10/site-packages/automodelcar
+[0.669s] copying /home/geovani/AutomodelCar/src/build/automodelcar/build/lib/automodelcar/lane_detector_node.py -> /home/geovani/AutomodelCar/src/install/automodelcar/lib/python3.10/site-packages/automodelcar
+[0.669s] copying /home/geovani/AutomodelCar/src/build/automodelcar/build/lib/automodelcar/nav_controller.py -> /home/geovani/AutomodelCar/src/install/automodelcar/lib/python3.10/site-packages/automodelcar
+[0.670s] byte-compiling /home/geovani/AutomodelCar/src/install/automodelcar/lib/python3.10/site-packages/automodelcar/obstacle_detector_node.py to obstacle_detector_node.cpython-310.pyc
+[0.671s] byte-compiling /home/geovani/AutomodelCar/src/install/automodelcar/lib/python3.10/site-packages/automodelcar/odom_node.py to odom_node.cpython-310.pyc
+[0.671s] byte-compiling /home/geovani/AutomodelCar/src/install/automodelcar/lib/python3.10/site-packages/automodelcar/camera_node.py to camera_node.cpython-310.pyc
+[0.672s] byte-compiling /home/geovani/AutomodelCar/src/install/automodelcar/lib/python3.10/site-packages/automodelcar/lane_detector_node.py to lane_detector_node.cpython-310.pyc
+[0.673s] byte-compiling /home/geovani/AutomodelCar/src/install/automodelcar/lib/python3.10/site-packages/automodelcar/nav_controller.py to nav_controller.cpython-310.pyc
+[0.673s] running install_data
+[0.674s] creating /home/geovani/AutomodelCar/src/install/automodelcar/share/automodelcar/launch
+[0.674s] copying launch/system.py -> /home/geovani/AutomodelCar/src/install/automodelcar/share/automodelcar/launch
+[0.674s] creating /home/geovani/AutomodelCar/src/install/automodelcar/share/automodelcar/config
+[0.674s] copying config/automodelcar.yaml -> /home/geovani/AutomodelCar/src/install/automodelcar/share/automodelcar/config
+[0.674s] running install_egg_info
+[0.675s] removing '/home/geovani/AutomodelCar/src/install/automodelcar/lib/python3.10/site-packages/automodelcar-0.0.0-py3.10.egg-info' (and everything under it)
+[0.675s] Copying ../build/automodelcar/automodelcar.egg-info to /home/geovani/AutomodelCar/src/install/automodelcar/lib/python3.10/site-packages/automodelcar-0.0.0-py3.10.egg-info
+[0.676s] running install_scripts
+[0.689s] Installing camera_node script to /home/geovani/AutomodelCar/src/install/automodelcar/lib/automodelcar
+[0.689s] Installing lane_detector_node script to /home/geovani/AutomodelCar/src/install/automodelcar/lib/automodelcar
+[0.689s] Installing nav_controller_node script to /home/geovani/AutomodelCar/src/install/automodelcar/lib/automodelcar
+[0.689s] Installing obstacle_detector_node script to /home/geovani/AutomodelCar/src/install/automodelcar/lib/automodelcar
+[0.689s] Installing odom_node script to /home/geovani/AutomodelCar/src/install/automodelcar/lib/automodelcar
+[0.689s] Installing sign_detector_node script to /home/geovani/AutomodelCar/src/install/automodelcar/lib/automodelcar
+[0.689s] writing list of installed files to '/home/geovani/AutomodelCar/src/build/automodelcar/install.log'
+[0.704s] Invoked command in '/home/geovani/AutomodelCar/src/automodelcar' returned '0': PYTHONPATH=/home/geovani/AutomodelCar/src/build/automodelcar/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/geovani/AutomodelCar/src/install/automodelcar/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/automodelcar build --build-base /home/geovani/AutomodelCar/src/build/automodelcar/build install --record /home/geovani/AutomodelCar/src/build/automodelcar/install.log --single-version-externally-managed install_data

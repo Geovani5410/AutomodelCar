@@ -1,0 +1,8 @@
+[console_scripts]
+camera_node = automodelcar.camera_node:main
+lane_detector_node = automodelcar.lane_detector_node:main
+nav_controller_node = automodelcar.nav_controller_node:main
+obstacle_detector_node = automodelcar.obstacle_detector_node:main
+odom_node = automodelcar.odom_node:main
+sign_detector_node = automodelcar.sign_detector_node:main
+

@@ -1,0 +1,37 @@
+[0.993s] Invoking command in '/home/geovani/AutomodelCar/src/main': PYTHONPATH=/home/geovani/AutomodelCar/src/build/main/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/geovani/AutomodelCar/src/install/main/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/main build --build-base /home/geovani/AutomodelCar/src/build/main/build install --record /home/geovani/AutomodelCar/src/build/main/install.log --single-version-externally-managed install_data
+[1.320s] running egg_info
+[1.320s] creating ../build/main/main.egg-info
+[1.321s] writing ../build/main/main.egg-info/PKG-INFO
+[1.321s] writing dependency_links to ../build/main/main.egg-info/dependency_links.txt
+[1.321s] writing entry points to ../build/main/main.egg-info/entry_points.txt
+[1.321s] writing requirements to ../build/main/main.egg-info/requires.txt
+[1.321s] writing top-level names to ../build/main/main.egg-info/top_level.txt
+[1.321s] writing manifest file '../build/main/main.egg-info/SOURCES.txt'
+[1.323s] reading manifest file '../build/main/main.egg-info/SOURCES.txt'
+[1.324s] writing manifest file '../build/main/main.egg-info/SOURCES.txt'
+[1.324s] running build
+[1.324s] running build_py
+[1.324s] creating /home/geovani/AutomodelCar/src/build/main/build
+[1.325s] creating /home/geovani/AutomodelCar/src/build/main/build/lib
+[1.325s] creating /home/geovani/AutomodelCar/src/build/main/build/lib/main
+[1.325s] copying main/__init__.py -> /home/geovani/AutomodelCar/src/build/main/build/lib/main
+[1.325s] copying main/welconme.py -> /home/geovani/AutomodelCar/src/build/main/build/lib/main
+[1.325s] running install
+[1.325s] running install_lib
+[1.326s] creating /home/geovani/AutomodelCar/src/install/main/lib/python3.10/site-packages/main
+[1.326s] copying /home/geovani/AutomodelCar/src/build/main/build/lib/main/__init__.py -> /home/geovani/AutomodelCar/src/install/main/lib/python3.10/site-packages/main
+[1.326s] copying /home/geovani/AutomodelCar/src/build/main/build/lib/main/welconme.py -> /home/geovani/AutomodelCar/src/install/main/lib/python3.10/site-packages/main
+[1.326s] byte-compiling /home/geovani/AutomodelCar/src/install/main/lib/python3.10/site-packages/main/__init__.py to __init__.cpython-310.pyc
+[1.327s] byte-compiling /home/geovani/AutomodelCar/src/install/main/lib/python3.10/site-packages/main/welconme.py to welconme.cpython-310.pyc
+[1.327s] running install_data
+[1.327s] creating /home/geovani/AutomodelCar/src/install/main/share/ament_index
+[1.327s] creating /home/geovani/AutomodelCar/src/install/main/share/ament_index/resource_index
+[1.327s] creating /home/geovani/AutomodelCar/src/install/main/share/ament_index/resource_index/packages
+[1.327s] copying resource/main -> /home/geovani/AutomodelCar/src/install/main/share/ament_index/resource_index/packages
+[1.327s] copying package.xml -> /home/geovani/AutomodelCar/src/install/main/share/main
+[1.328s] running install_egg_info
+[1.329s] Copying ../build/main/main.egg-info to /home/geovani/AutomodelCar/src/install/main/lib/python3.10/site-packages/main-0.0.0-py3.10.egg-info
+[1.330s] running install_scripts
+[1.354s] Installing welconme script to /home/geovani/AutomodelCar/src/install/main/lib/main
+[1.355s] writing list of installed files to '/home/geovani/AutomodelCar/src/build/main/install.log'
+[1.381s] Invoked command in '/home/geovani/AutomodelCar/src/main' returned '0': PYTHONPATH=/home/geovani/AutomodelCar/src/build/main/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/geovani/AutomodelCar/src/install/main/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/main build --build-base /home/geovani/AutomodelCar/src/build/main/build install --record /home/geovani/AutomodelCar/src/build/main/install.log --single-version-externally-managed install_data

@@ -1,0 +1,69 @@
+# ================================================================
+#  automodelcar.yaml  —  Parámetros de todos los nodos
+#  AutoModelCar · ROS2 Humble
+# ================================================================
+
+# ── camera_node ─────────────────────────────────────────────────
+camera_node:
+  ros__parameters:
+    device_id: 0        # ← se sobreescribe con device_id:=X en el launch
+    width:     640
+    height:    480
+    fps:       30
+    frame_id:  camera_link
+
+# ── lane_detector_node ──────────────────────────────────────────
+lane_detector_node:
+  ros__parameters:
+    roi_top_ratio:   0.55   # ignorar el 55% superior (cielo, lejos)
+    canny_low:        50
+    canny_high:       150
+    hough_threshold:  30
+    hough_min_length: 20
+    hough_max_gap:    40
+    blur_kernel:       5
+
+# ── obstacle_detector_node ──────────────────────────────────────
+obstacle_detector_node:
+  ros__parameters:
+    vl53_stop_mm:    300.0  # parar si ToF < 30 cm
+    vl53_slow_mm:    600.0  # frenar si ToF < 60 cm
+    cam_roi_ratio:   0.40   # ROI visual desde el 40% de la imagen
+    min_contour_area: 2000  # área mínima de contorno para ser obstáculo
+
+# ── odom_node ───────────────────────────────────────────────────
+odom_node:
+  ros__parameters:
+    wheel_radius_m:     0.033   # ← MEDIR RUEDA REAL (radio en metros)
+    encoder_cpr:        20      # ← MEDIR pulsos/revolución del encoder
+    wheelbase_m:        0.165   # ← MEDIR distancia entre ejes (metros)
+    imu_yaw_offset_deg: 0.0     # calibrar con el robot en reposo apuntando al frente
+
+# ── nav_controller_node ─────────────────────────────────────────
+nav_controller_node:
+  ros__parameters:
+    # PID de dirección (error en px → corrección en grados)
+    # Ajustar en pista real: empezar con kp pequeño (0.05) e ir subiendo
+    pid_kp:            0.08
+    pid_ki:            0.001
+    pid_kd:            0.02
+    pid_max_deg:       40.0     # ±40° corrección máxima
+
+    ctrl_freq:         20.0     # Hz del loop de control
+
+    # Velocidades
+    speed_normal:      0.3      # m/s en recta
+    speed_turn:        0.15     # m/s en curva pronunciada
+    speed_slow:        0.1      # m/s por señal SLOW o obstáculo lejano
+    speed_stop:        0.0      # m/s STOP
+
+    turn_threshold_px: 60.0     # error en px a partir del cual frenar
+
+    # Servo — valores calibrados físicamente
+    servo_center:      90.0     # grados → recto
+    servo_min:          0.0     # grados → máximo izquierda
+    servo_max:        180.0     # grados → máximo derecha
+
+    # ToF thresholds (también en obstacle_detector, aquí para nav)
+    tof_stop_mm:      300.0
+    tof_slow_mm:      600.0

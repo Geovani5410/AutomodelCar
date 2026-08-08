@@ -1,0 +1,60 @@
+# ================================================================
+#  tmr.yaml  —  Torneo Mexicano de Robótica
+#  Pista: líneas BLANCAS sobre piso NEGRO
+#  Sensores: cámara + VL53L0X (ToF permitido en TMR)
+# ================================================================
+
+camera_node:
+  ros__parameters:
+    device_id: 0
+    width:     640
+    height:    480
+    fps:       30
+    frame_id:  camera_link
+
+lane_detector_node:
+  ros__parameters:
+    track_mode:        white_on_black
+    roi_top_ratio:     0.55
+    brightness_thresh: 180
+    canny_low:          50
+    canny_high:         150
+    hough_threshold:    30
+    hough_min_length:   20
+    hough_max_gap:      40
+    blur_kernel:         5
+
+obstacle_detector_node:
+  ros__parameters:
+    mode:       tof              # usa VL53L0X
+    stop_mm:    300.0
+    slow_mm:    600.0
+    timeout_s:    0.5
+
+odom_node:
+  ros__parameters:
+    wheel_radius_m:     0.033
+    encoder_cpr:        20
+    wheelbase_m:        0.165
+    imu_yaw_offset_deg: 0.0
+
+nav_controller_node:
+  ros__parameters:
+    pid_kp:            0.08
+    pid_ki:            0.001
+    pid_kd:            0.02
+    pid_max_deg:       40.0
+    ctrl_freq:         20.0
+    speed_normal:      0.3
+    speed_turn:        0.15
+    speed_slow:        0.1
+    speed_stop:        0.0
+    turn_threshold_px: 60.0
+    servo_center:      90.0
+    servo_min:          0.0
+    servo_max:        180.0
+    tof_stop_mm:      300.0
+    tof_slow_mm:      600.0
+    # TMR no requiere parada en intersecciones
+    intersection_stop_s: 0.0
+    competition: tmr

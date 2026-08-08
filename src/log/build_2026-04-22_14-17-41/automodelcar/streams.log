@@ -1,0 +1,37 @@
+[1.584s] Invoking command in '/home/geovani/AutomodelCar/src/automodelcar': PYTHONPATH=/home/geovani/AutomodelCar/src/build/automodelcar/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/geovani/AutomodelCar/src/install/automodelcar/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/automodelcar build --build-base /home/geovani/AutomodelCar/src/build/automodelcar/build install --record /home/geovani/AutomodelCar/src/build/automodelcar/install.log --single-version-externally-managed install_data
+[1.909s] running egg_info
+[1.910s] creating ../build/automodelcar/automodelcar.egg-info
+[1.910s] writing ../build/automodelcar/automodelcar.egg-info/PKG-INFO
+[1.910s] writing dependency_links to ../build/automodelcar/automodelcar.egg-info/dependency_links.txt
+[1.911s] writing entry points to ../build/automodelcar/automodelcar.egg-info/entry_points.txt
+[1.911s] writing requirements to ../build/automodelcar/automodelcar.egg-info/requires.txt
+[1.911s] writing top-level names to ../build/automodelcar/automodelcar.egg-info/top_level.txt
+[1.911s] writing manifest file '../build/automodelcar/automodelcar.egg-info/SOURCES.txt'
+[1.913s] reading manifest file '../build/automodelcar/automodelcar.egg-info/SOURCES.txt'
+[1.914s] writing manifest file '../build/automodelcar/automodelcar.egg-info/SOURCES.txt'
+[1.914s] running build
+[1.914s] running build_py
+[1.914s] creating /home/geovani/AutomodelCar/src/build/automodelcar/build
+[1.914s] creating /home/geovani/AutomodelCar/src/build/automodelcar/build/lib
+[1.914s] creating /home/geovani/AutomodelCar/src/build/automodelcar/build/lib/automodelcar
+[1.914s] copying automodelcar/__init__.py -> /home/geovani/AutomodelCar/src/build/automodelcar/build/lib/automodelcar
+[1.915s] copying automodelcar/welconme.py -> /home/geovani/AutomodelCar/src/build/automodelcar/build/lib/automodelcar
+[1.915s] running install
+[1.915s] running install_lib
+[1.915s] creating /home/geovani/AutomodelCar/src/install/automodelcar/lib/python3.10/site-packages/automodelcar
+[1.915s] copying /home/geovani/AutomodelCar/src/build/automodelcar/build/lib/automodelcar/__init__.py -> /home/geovani/AutomodelCar/src/install/automodelcar/lib/python3.10/site-packages/automodelcar
+[1.916s] copying /home/geovani/AutomodelCar/src/build/automodelcar/build/lib/automodelcar/welconme.py -> /home/geovani/AutomodelCar/src/install/automodelcar/lib/python3.10/site-packages/automodelcar
+[1.916s] byte-compiling /home/geovani/AutomodelCar/src/install/automodelcar/lib/python3.10/site-packages/automodelcar/__init__.py to __init__.cpython-310.pyc
+[1.916s] byte-compiling /home/geovani/AutomodelCar/src/install/automodelcar/lib/python3.10/site-packages/automodelcar/welconme.py to welconme.cpython-310.pyc
+[1.916s] running install_data
+[1.917s] creating /home/geovani/AutomodelCar/src/install/automodelcar/share/ament_index
+[1.917s] creating /home/geovani/AutomodelCar/src/install/automodelcar/share/ament_index/resource_index
+[1.917s] creating /home/geovani/AutomodelCar/src/install/automodelcar/share/ament_index/resource_index/packages
+[1.917s] copying resource/automodelcar -> /home/geovani/AutomodelCar/src/install/automodelcar/share/ament_index/resource_index/packages
+[1.917s] copying package.xml -> /home/geovani/AutomodelCar/src/install/automodelcar/share/automodelcar
+[1.917s] running install_egg_info
+[1.919s] Copying ../build/automodelcar/automodelcar.egg-info to /home/geovani/AutomodelCar/src/install/automodelcar/lib/python3.10/site-packages/automodelcar-0.0.0-py3.10.egg-info
+[1.920s] running install_scripts
+[1.944s] Installing welconme script to /home/geovani/AutomodelCar/src/install/automodelcar/lib/automodelcar
+[1.945s] writing list of installed files to '/home/geovani/AutomodelCar/src/build/automodelcar/install.log'
+[1.974s] Invoked command in '/home/geovani/AutomodelCar/src/automodelcar' returned '0': PYTHONPATH=/home/geovani/AutomodelCar/src/build/automodelcar/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/geovani/AutomodelCar/src/install/automodelcar/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/automodelcar build --build-base /home/geovani/AutomodelCar/src/build/automodelcar/build install --record /home/geovani/AutomodelCar/src/build/automodelcar/install.log --single-version-externally-managed install_data

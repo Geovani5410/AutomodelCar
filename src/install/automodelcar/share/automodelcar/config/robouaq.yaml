@@ -1,0 +1,79 @@
+# ================================================================
+#  robouaq.yaml  —  RoboUAQ 2026 · UAQ Querétaro
+#  Pista: líneas NEGRAS (cinta de aislar) sobre piso PVC GRIS/BLANCO
+#  Sensores: SOLO visión (regla 2.6 — VL53L0X prohibido)
+#  Obstáculos: banderas detectadas visualmente
+#  Señales: AprilTags familia 36h11 (4-8 cm)
+# ================================================================
+#tag36h11
+camera_node:
+  ros__parameters:
+    device_id: 0
+    width:     640
+    height:    480
+    fps:       30
+    frame_id:  camera_link
+
+lane_detector_node:
+  ros__parameters:
+    track_mode:        black_on_white   # cinta negra sobre PVC gris/blanco
+    roi_top_ratio:     0.55
+    brightness_thresh: 80               # umbral bajo para detectar negro
+    canny_low:          40
+    canny_high:         120
+    hough_threshold:    25
+    hough_min_length:   15
+    hough_max_gap:      50
+    blur_kernel:         5
+
+obstacle_detector_node:
+  ros__parameters:
+    mode:              visual           # SOLO visión (regla 2.6)
+    # Color de las banderas — ajustar en competencia
+    # Naranja típico de banderas de competencia
+    flag_h_low:        5
+    flag_h_high:       25
+    flag_s_low:        120
+    flag_v_low:        80
+    min_contour_area:  1500
+    roi_top_ratio:     0.35             # zona delantera más cercana
+    stop_visual_area:  4000             # área px² para STOP
+
+sign_detector_node:
+  ros__parameters:
+    apriltag_family:   tag36h11
+    # Mapa ID → comando (ajustar IDs reales de los tags de la competencia)
+    # Valores típicos FIRA Challenge — confirmar con organizadores
+    tag_no_pasar:      0
+    tag_sin_salida:    1
+    tag_vuelta_der:    2
+    tag_vuelta_izq:    3
+    tag_siga_frente:   4
+    tag_alto:          5
+    detection_dist_m:  1.2              # distancia máxima para considerar señal válida
+
+odom_node:
+  ros__parameters:
+    wheel_radius_m:     0.033
+    encoder_cpr:        20
+    wheelbase_m:        0.165
+    imu_yaw_offset_deg: 0.0
+
+nav_controller_node:
+  ros__parameters:
+    pid_kp:            0.06             # más suave para PVC (puede resbalar)
+    pid_ki:            0.001
+    pid_kd:            0.025
+    pid_max_deg:       35.0
+    ctrl_freq:         20.0
+    speed_normal:      0.25             # más lento — pista compleja con señales
+    speed_turn:        0.12
+    speed_slow:        0.08
+    speed_stop:        0.0
+    turn_threshold_px: 50.0
+    servo_center:      90.0
+    servo_min:          0.0
+    servo_max:        180.0
+    # Regla 1.7: detenerse 3 segundos antes de cada cruce
+    intersection_stop_s: 3.0
+    competition: robouaq

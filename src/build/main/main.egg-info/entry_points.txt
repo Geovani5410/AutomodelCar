@@ -1,0 +1,3 @@
+[console_scripts]
+welconme = main.welconme:main
+

@@ -1,0 +1,6 @@
+source;share/automodelcar/hook/pythonpath.ps1
+source;share/automodelcar/hook/pythonpath.dsv
+source;share/automodelcar/hook/pythonpath.sh
+source;share/automodelcar/hook/ament_prefix_path.ps1
+source;share/automodelcar/hook/ament_prefix_path.dsv
+source;share/automodelcar/hook/ament_prefix_path.sh

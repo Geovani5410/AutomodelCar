@@ -1,0 +1,35 @@
+running egg_info
+creating ../build/automodelcar/automodelcar.egg-info
+writing ../build/automodelcar/automodelcar.egg-info/PKG-INFO
+writing dependency_links to ../build/automodelcar/automodelcar.egg-info/dependency_links.txt
+writing entry points to ../build/automodelcar/automodelcar.egg-info/entry_points.txt
+writing requirements to ../build/automodelcar/automodelcar.egg-info/requires.txt
+writing top-level names to ../build/automodelcar/automodelcar.egg-info/top_level.txt
+writing manifest file '../build/automodelcar/automodelcar.egg-info/SOURCES.txt'
+reading manifest file '../build/automodelcar/automodelcar.egg-info/SOURCES.txt'
+writing manifest file '../build/automodelcar/automodelcar.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/geovani/AutomodelCar/src/build/automodelcar/build
+creating /home/geovani/AutomodelCar/src/build/automodelcar/build/lib
+creating /home/geovani/AutomodelCar/src/build/automodelcar/build/lib/automodelcar
+copying automodelcar/__init__.py -> /home/geovani/AutomodelCar/src/build/automodelcar/build/lib/automodelcar
+copying automodelcar/welconme.py -> /home/geovani/AutomodelCar/src/build/automodelcar/build/lib/automodelcar
+running install
+running install_lib
+creating /home/geovani/AutomodelCar/src/install/automodelcar/lib/python3.10/site-packages/automodelcar
+copying /home/geovani/AutomodelCar/src/build/automodelcar/build/lib/automodelcar/__init__.py -> /home/geovani/AutomodelCar/src/install/automodelcar/lib/python3.10/site-packages/automodelcar
+copying /home/geovani/AutomodelCar/src/build/automodelcar/build/lib/automodelcar/welconme.py -> /home/geovani/AutomodelCar/src/install/automodelcar/lib/python3.10/site-packages/automodelcar
+byte-compiling /home/geovani/AutomodelCar/src/install/automodelcar/lib/python3.10/site-packages/automodelcar/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/geovani/AutomodelCar/src/install/automodelcar/lib/python3.10/site-packages/automodelcar/welconme.py to welconme.cpython-310.pyc
+running install_data
+creating /home/geovani/AutomodelCar/src/install/automodelcar/share/ament_index
+creating /home/geovani/AutomodelCar/src/install/automodelcar/share/ament_index/resource_index
+creating /home/geovani/AutomodelCar/src/install/automodelcar/share/ament_index/resource_index/packages
+copying resource/automodelcar -> /home/geovani/AutomodelCar/src/install/automodelcar/share/ament_index/resource_index/packages
+copying package.xml -> /home/geovani/AutomodelCar/src/install/automodelcar/share/automodelcar
+running install_egg_info
+Copying ../build/automodelcar/automodelcar.egg-info to /home/geovani/AutomodelCar/src/install/automodelcar/lib/python3.10/site-packages/automodelcar-0.0.0-py3.10.egg-info
+running install_scripts
+Installing welconme script to /home/geovani/AutomodelCar/src/install/automodelcar/lib/automodelcar
+writing list of installed files to '/home/geovani/AutomodelCar/src/build/automodelcar/install.log'
