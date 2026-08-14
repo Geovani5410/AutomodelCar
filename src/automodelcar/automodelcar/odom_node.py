@@ -9,10 +9,9 @@ Calcula la odometría del robot fusionando:
 Publica:
   /odom  (nav_msgs/Odometry)   — posición y velocidad en frame 'odom'
 
-El modelo cinemático es un vehículo Ackermann (bicicleta):
+El modelo cinemático es un Ackermann :
   x_new  = x + Δd · cos(θ)
   y_new  = y + Δd · sin(θ)
-  θ      = yaw del IMU (más confiable que integrar encoder)
 
 Parámetros:
   wheel_radius_m     (float) — radio de la rueda en metros

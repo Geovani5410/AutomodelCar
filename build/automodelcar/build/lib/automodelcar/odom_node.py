@@ -64,9 +64,9 @@ class OdomNode(Node):
         super().__init__('odom_node')
 
         # ── Parámetros ─────────────────────────────────────────────────
-        self.declare_parameter('wheel_radius_m',     0.033)  # ~3.3 cm (ajustar)
+        self.declare_parameter('wheel_radius_m',     0.3165)  # ~3.3 cm (ajustar)
         self.declare_parameter('encoder_cpr',        20)     # pulsos/rev (ajustar)
-        self.declare_parameter('wheelbase_m',        0.165)  # distancia entre ejes (ajustar)
+        self.declare_parameter('wheelbase_m',        0.251)  # distancia entre ejes (ajustar)
         self.declare_parameter('imu_yaw_offset_deg', 0.0)    # offset IMU
 
         self.r_wheel  = self.get_parameter('wheel_radius_m').value

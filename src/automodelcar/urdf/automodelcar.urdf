@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="automodelcar">
+
+<link name="base_footprint"/>
+
+  <joint name="base_footprint_joint" type="fixed">
+    <parent link="base_footprint"/>
+    <child link="base_link"/>
+    <origin xyz="0 0 0" rpy="-1.5708 0  0"/>
+  </joint>
+
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="-0.0134589710846518 -0.0372737921759494 0.00169797359589537"
+        rpy="0 0 0" />
+      <mass
+        value="1.28065248078051" />
+      <inertia
+        ixx="0.0034532184797"
+        ixy="-1.55054184238745E-05"
+        ixz="1.45272125928281E-07"
+        iyy="0.00631378042091874"
+        iyz="-1.84128670586275E-07"
+        izz="0.0041612198536402" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://automodelcar/meshes/base_link.stl" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://automodelcar/meshes/base_link.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="RUEDA SUPERIOR DERECHA_Link">
+    <inertial>
+      <origin
+        xyz="0.00291493219144404 0.0119501912621473 -1.11022302462516E-16"
+        rpy="0 0 0" />
+      <mass
+        value="0.0697192840781767" />
+      <inertia
+        ixx="2.5146980686885E-05"
+        ixy="3.99403646476175E-06"
+        ixz="-2.38489283189179E-20"
+        iyy="4.05468786396181E-05"
+        iyz="-1.18996626663276E-19"
+        izz="2.41727414291575E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://automodelcar/meshes/rueda_superior_derecha_link.stl" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://automodelcar/meshes/rueda_superior_derecha_link.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="RUEDA SUPERIROR DERECHA"
+    type="continuous">
+    <origin
+      xyz="-0.15286 -0.008 0.0685"
+      rpy="1.5708 -0.23925 1.5708" />
+    <parent
+      link="base_link" />
+    <child
+      link="RUEDA SUPERIOR DERECHA_Link" />
+    <axis
+      xyz="-0.2370 -0.9715 0" />
+    <limit
+      effort="100"
+      velocity="100" />
+    <dynamics
+      damping="0.1"
+      friction="0.1" />
+  </joint>
+  <link
+    name="RUEDA SUPERIOR IZQUIERDA_Link">
+    <inertial>
+      <origin
+        xyz="5.55111512312578E-17 -2.22044604925031E-16 0.0116994349364504"
+        rpy="0 0 0" />
+      <mass
+        value="0.0697192840781767" />
+      <inertia
+        ixx="2.41727414291575E-05"
+        ixy="-3.3881317890172E-21"
+        ixz="1.30682251205088E-20"
+        iyy="2.41727414291575E-05"
+        iyz="-6.26055606774518E-21"
+        izz="4.15211178973455E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://automodelcar/meshes/rueda_superior_izquierda_link.stl" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://automodelcar/meshes/rueda_superior_izquierda_link.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="REUDA SUPERIOR IZQUIERDA"
+    type="continuous">
+    <origin
+      xyz="-0.15256 -0.007907 -0.0925"
+      rpy="0 0 -2.0976" />
+    <parent
+      link="base_link" />
+    <child
+      link="RUEDA SUPERIOR IZQUIERDA_Link" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      effort="100"
+      velocity="100" />
+    <dynamics
+      damping="0.1"
+      friction="0.1" />
+  </joint>
+  <link
+    name="RUEDA INFERIOR IZQUIERDA_Link">
+    <inertial>
+      <origin
+        xyz="-0.00800000000000002 0.00621935156822648 -1.11022302462516E-16"
+        rpy="0 0 0" />
+      <mass
+        value="0.0697192840781767" />
+      <inertia
+        ixx="2.41727414291575E-05"
+        ixy="-2.92685568686095E-20"
+        ixz="-4.5153997414604E-21"
+        iyy="4.15211178973456E-05"
+        iyz="-3.03282853354698E-19"
+        izz="2.41727414291575E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://automodelcar/meshes/rueda_inferior_izquierda_link.stl" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://automodelcar/meshes/rueda_inferior_izquierda_link.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="RUEDA IBFERIOR IZQUIERDA"
+    type="continuous">
+    <origin
+      xyz="0.10766 0 -0.074581"
+      rpy="-1.5708 0 1.5708" />
+    <parent
+      link="base_link" />
+    <child
+      link="RUEDA INFERIOR IZQUIERDA_Link" />
+    <axis
+      xyz="0 -1 0" />
+    <limit
+      effort="100"
+      velocity="100" />
+    <dynamics
+      damping="0.1"
+      friction="0.1" />
+  </joint>
+  <link
+    name="RUEDA INFERIOR DERECHA_Link">
+    <inertial>
+      <origin
+        xyz="0 0.0123005650635497 1.87350135405495E-16"
+        rpy="0 0 0" />
+      <mass
+        value="0.0697192840781767" />
+      <inertia
+        ixx="2.41727414291575E-05"
+        ixy="-9.0116986909673E-20"
+        ixz="1.63215015338322E-21"
+        iyy="4.15211178973455E-05"
+        iyz="1.88241171095632E-19"
+        izz="2.41727414291575E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://automodelcar/meshes/rueda_inferior_derecha_link.stl" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://automodelcar/meshes/rueda_inferior_derecha_link.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="RUEDA INFERIOR DERECHA"
+    type="continuous">
+    <origin
+      xyz="0.10766 -0.008 0.0685"
+      rpy="1.5708 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="RUEDA INFERIOR DERECHA_Link" />
+    <axis
+      xyz="0 -1 0" />
+    <limit
+      effort="100"
+      velocity="100" />
+    <dynamics
+      damping="0.1"
+      friction="0.1" />
+  </joint>
+</robot>

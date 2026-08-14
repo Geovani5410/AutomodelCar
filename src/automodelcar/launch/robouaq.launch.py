@@ -1,16 +1,12 @@
 """
-robouaq.launch.py  —  RoboUAQ 2026
-====================================
+robouaq.launch.py
 Lanza: camera + lane_detector + obstacle(visual) + sign_detector + odom + nav_controller
 
-Regla 2.6: SOLO sensores de visión.
-  → Sin VL53L0X
-  → Obstáculos detectados por cámara
-  → Señales via AprilTag 36h11
+Regla 2.6: SOLO sensores de vision.
+  Sin VL53L0X
+  Obstaculos detectados por camara
+  Señales via AprilTag 36h11
 
-Uso:
-  ros2 launch automodelcar robouaq.launch.py
-  ros2 launch automodelcar robouaq.launch.py device_id:=2
 """
 
 from launch import LaunchDescription

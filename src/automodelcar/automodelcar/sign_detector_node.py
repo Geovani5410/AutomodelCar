@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
 """
-sign_detector_node.py  —  AutoModelCar · ROS2 Humble · RoboUAQ 2026
-=====================================================================
+sign_detector_node.py 
 Detecta AprilTags (familia 36h11) en /camera/rgb/raw y los mapea
-a comandos de señal de tráfico según el reglamento RoboUAQ.
+a comandos de se;al de trafico según el reglamento RoboUAQ.
 
 Reglamento 1.5:
   Marcadores AprilTags, family 36h11, tamaño 4-8 cm,

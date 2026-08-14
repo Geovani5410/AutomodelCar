@@ -1,15 +1,10 @@
 """
-automodelcar.launch.py  —  AutoModelCar · ROS2 Humble
-======================================================
-Lanza todos los nodos del sistema.
+automodelcar.launch.py 
 
 Argumentos de CLI:
-  device_id  — índice de /dev/videoX  (default: 0)
-  mode       — 'auto' | 'manual'      (default: auto)
+  device_id  indice de /dev/videoX  (default: 0)
+  mode       'auto' | 'manual'      (default: auto)
 
-Ejemplos:
-  ros2 launch automodelcar automodelcar.launch.py
-  ros2 launch automodelcar automodelcar.launch.py device_id:=2
 """
 
 from launch import LaunchDescription
